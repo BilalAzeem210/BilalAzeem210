@@ -19,7 +19,7 @@
 - 🛠️ **Backend & APIs:** Experienced with Firebase, REST APIs & State Management (Getx, Riverpod).
 - 🌱 **Learning:** Currently expanding into Python & AI fundamentals.
 - 💬 **Ask me about:** Flutter, App Architecture, and Mobile UI/UX Implementation.
-- 📫 **Reach me at:** bilalazeem.dev@gmail.com
+- 📫 **Reach me at:** biazeem210@gmail.com
 
 ---
 
